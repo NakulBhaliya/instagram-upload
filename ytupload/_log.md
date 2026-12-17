@@ -7,3 +7,6 @@ date | topic | style | title | status
 2026-12-17 | why you hiccup | Inside Out 2D | Why Do You Hiccup? #shorts | scheduled public 2026-12-17 10:00 IST via Zapier, https://www.youtube.com/shorts/TVBt8-qaBjY
 2026-12-17 | what to do if you're stuck in an elevator | Stick Story | Stuck In An Elevator? Do This #shorts | scheduled public 2026-12-17 16:00 IST via Zapier, https://www.youtube.com/shorts/EfgTpJAC4gU
 2026-12-17 | why you get goosebumps | Inside Out 2D | Why Do You Get Goosebumps? #shorts | scheduled public 2026-12-17 20:00 IST via Zapier, https://www.youtube.com/shorts/rA4xcbh2zTM
+2026-12-18 | what to do if your car sinks in water | Stick Story | Your Car Is Sinking. You Have 60 Seconds #shorts | ready, waiting for yes (10:00 IST)
+2026-12-18 | how to stop brain freeze | Inside Out 2D | The Tongue Trick That Stops Brain Freeze #shorts | ready, waiting for yes (16:00 IST)
+2026-12-18 | why ears pop on a plane | Inside Out 2D | Never Sleep While Your Plane Lands #shorts | ready, waiting for yes (20:00 IST)
