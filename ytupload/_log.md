@@ -10,6 +10,6 @@ date | topic | style | title | status
 2026-12-18 | what to do if your car sinks in water | Stick Story | Your Car Is Sinking. You Have 60 Seconds #shorts | scheduled public 2026-12-18 10:00 IST via Zapier, https://www.youtube.com/shorts/ihYzAsSFLns
 2026-12-18 | how to stop brain freeze | Inside Out 2D | The Tongue Trick That Stops Brain Freeze #shorts | scheduled public 2026-12-18 16:00 IST via Zapier, https://www.youtube.com/shorts/aHX2HPINhLI
 2026-12-18 | why ears pop on a plane | Inside Out 2D | Never Sleep While Your Plane Lands #shorts | scheduled public 2026-12-18 20:00 IST via Zapier, https://www.youtube.com/shorts/SsMoTBnhlZE
-2026-12-19 | what to do in a rip current | Stick Story | Caught In A Rip Current? Don't Swim Back #shorts | ready, waiting for yes (10:00 IST)
-2026-12-19 | does knuckle cracking cause arthritis | Inside Out 2D | He Cracked One Hand For 60 Years #shorts | ready, waiting for yes (16:00 IST)
-2026-12-19 | why your foot falls asleep | Inside Out 2D | Your Foot Falls Asleep. It's Not Your Blood #shorts | ready, waiting for yes (20:00 IST)
+2026-12-19 | what to do in a rip current | Stick Story | Caught In A Rip Current? Don't Swim Back #shorts | scheduled public 2026-12-19 10:00 IST via Zapier, https://www.youtube.com/shorts/wSlp58c3L8A
+2026-12-19 | does knuckle cracking cause arthritis | Inside Out 2D | He Cracked One Hand For 60 Years #shorts | scheduled public 2026-12-19 16:00 IST via Zapier, https://www.youtube.com/shorts/VumpidDhoo4
+2026-12-19 | why your foot falls asleep | Inside Out 2D | Your Foot Falls Asleep. It's Not Your Blood #shorts | scheduled public 2026-12-19 20:00 IST via vidIQ (Zapier throttled), https://www.youtube.com/shorts/__RjoXeJIQU
