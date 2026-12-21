@@ -19,3 +19,6 @@ date | topic | style | title | status
 2026-12-21 | what to do if lost in the woods | Stick Story | Lost In The Woods? Stop Walking #shorts | scheduled public 2026-12-21 10:00 IST via Zapier, https://www.youtube.com/shorts/IEcaIES3Pj0
 2026-12-21 | why your nose runs in the cold | Inside Out 2D | Why Your Nose Runs In The Cold #shorts | scheduled public 2026-12-21 16:00 IST via Zapier, https://www.youtube.com/shorts/ISejnLtjIok
 2026-12-21 | why the sun makes you sneeze | Inside Out 2D | Why The Sun Makes You Sneeze #shorts | scheduled public 2026-12-21 20:00 IST via Zapier, https://www.youtube.com/shorts/NMOlN4m9_oo
+2026-12-22 | what to do if a snake bites you | Stick Story | Bitten By A Snake? Don't Do This #shorts | ready, waiting for yes (10:00 IST)
+2026-12-22 | how to drive in thick fog | Stick Story | Driving In Thick Fog? Don't Do This #shorts | ready, waiting for yes (16:00 IST)
+2026-12-22 | Poon Lim, 133 days alone on a raft | Inside Out 2D | He Survived 133 Days Alone At Sea #shorts | ready, waiting for yes (20:00 IST)
