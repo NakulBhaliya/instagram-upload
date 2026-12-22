@@ -23,6 +23,6 @@ date | topic | style | title | status
 2026-12-22 | how to drive in thick fog | Stick Story | Driving In Thick Fog? Don't Do This #shorts | scheduled public 2026-12-22 16:00 IST via Zapier, https://www.youtube.com/shorts/pVkM96ZOWQo
 2026-12-22 | Poon Lim, 133 days alone on a raft | Inside Out 2D | He Survived 133 Days Alone At Sea #shorts | scheduled public 2026-12-22 20:00 IST via Zapier, https://www.youtube.com/shorts/bf_P_fAMRY4
 2026-12-22 | what to do if someone is getting electrocuted (extra) | Stick Story | Someone's Getting Shocked? Don't Do This #shorts | published public 2026-12-22 19:54 IST via Zapier, https://www.youtube.com/shorts/hoSikz-LEJo
-2026-12-23 | drowning rescue: don't jump in, throw something that floats | stick-story | Someone Is Drowning? Don't Jump In #shorts | ready, waiting for yes (10:00 IST)
-2026-12-23 | burn first aid: no toothpaste, cool running water 10-20 min | inside-out | Burned Your Hand? Don't Do This #shorts | ready, waiting for yes (16:00 IST)
-2026-12-23 | Joe Simpson, Siula Grande 1985: partner cut the rope | inside-out | His Partner Cut The Rope. He Survived #shorts | ready, waiting for yes (20:00 IST)
+2026-12-23 | drowning rescue: don't jump in, throw something that floats | Stick Story | Someone Is Drowning? Don't Jump In #shorts | ready, waiting for yes (10:00 IST)
+2026-12-23 | burn first aid: no toothpaste, cool running water 10-20 min | Inside Out 2D | Burned Your Hand? Don't Do This #shorts | ready, waiting for yes (16:00 IST)
+2026-12-23 | Joe Simpson, Siula Grande 1985: partner cut the rope | Inside Out 2D | His Partner Cut The Rope. He Survived #shorts | ready, waiting for yes (20:00 IST)
