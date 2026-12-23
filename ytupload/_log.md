@@ -26,3 +26,6 @@ date | topic | style | title | status
 2026-12-23 | drowning rescue: don't jump in, throw something that floats | Stick Story | Someone Is Drowning? Don't Jump In #shorts | scheduled public 2026-12-23 10:00 IST via vidIQ (Zapier refused: too many requests), https://www.youtube.com/shorts/yc7iAt63Pus
 2026-12-23 | burn first aid: no toothpaste, cool running water 10-20 min | Inside Out 2D | Burned Your Hand? Don't Do This #shorts | scheduled public 2026-12-23 16:00 IST via vidIQ (Zapier refused: too many requests), https://www.youtube.com/shorts/8uPcqTmegHw
 2026-12-23 | Joe Simpson, Siula Grande 1985: partner cut the rope | Inside Out 2D | His Partner Cut The Rope. He Survived #shorts | scheduled public 2026-12-23 20:00 IST via vidIQ (Zapier refused: too many requests), https://www.youtube.com/shorts/sFGpoS3ow4k
+2026-12-24 | LPG gas leak: don't touch switches, regulator off, open windows, 1906 | Inside Out 2D | Smell Gas At Home? Don't Touch That Switch #shorts | ready, waiting for yes (10:00 IST)
+2026-12-24 | choking first aid: let them cough, 5 back blows, 5 abdominal thrusts | Stick Story | Someone Is Choking? Don't Do This #shorts | ready, waiting for yes (16:00 IST)
+2026-12-24 | Aron Ralston, trapped by a boulder 5 days (Utah 2003) | Inside Out 2D | Trapped By A Boulder For 5 Days #shorts | ready, waiting for yes (20:00 IST)
