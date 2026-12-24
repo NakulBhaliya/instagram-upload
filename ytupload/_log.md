@@ -29,3 +29,6 @@ date | topic | style | title | status
 2026-12-24 | LPG gas leak: don't touch switches, regulator off, open windows, 1906 | Inside Out 2D | Smell Gas At Home? Don't Touch That Switch #shorts | scheduled public 2026-12-24 10:00 IST via vidIQ (Zapier refused: too many requests), https://www.youtube.com/shorts/2M-9NyBsTHU
 2026-12-24 | choking first aid: let them cough, 5 back blows, 5 abdominal thrusts | Stick Story | Someone Is Choking? Don't Do This #shorts | scheduled public 2026-12-24 16:00 IST via vidIQ (Zapier refused: too many requests), https://www.youtube.com/shorts/JVf7CAXO53I
 2026-12-24 | Aron Ralston, trapped by a boulder 5 days (Utah 2003) | Inside Out 2D | Trapped By A Boulder For 5 Days #shorts | scheduled public 2026-12-24 20:00 IST via vidIQ (Zapier refused: too many requests), https://www.youtube.com/shorts/-XfVYEck0Qw
+2026-12-25 | dog bite: wash 15 min with soap and water, rabies vaccine same day | Stick Story | Bitten By A Dog? Don't Ignore It #shorts | ready, waiting for yes (10:00 IST)
+2026-12-25 | nosebleed: don't tilt head back, lean forward, pinch 10-15 min | Inside Out 2D | Nosebleed? Don't Tilt Your Head Back #shorts | ready, waiting for yes (16:00 IST)
+2026-12-25 | Mauro Prosperi, lost 9 days in the Sahara (1994) | Inside Out 2D | Lost In The Sahara For 9 Days #shorts | ready, waiting for yes (20:00 IST)
