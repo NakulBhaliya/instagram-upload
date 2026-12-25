@@ -32,3 +32,6 @@ date | topic | style | title | status
 2026-12-25 | dog bite: wash 15 min with soap and water, rabies vaccine same day | Stick Story | Bitten By A Dog? Don't Ignore It #shorts | scheduled public 2026-12-25 10:00 IST via vidIQ (Zapier refused: too many requests), https://www.youtube.com/shorts/oWxYRfC0gRc
 2026-12-25 | nosebleed: don't tilt head back, lean forward, pinch 10-15 min | Inside Out 2D | Nosebleed? Don't Tilt Your Head Back #shorts | scheduled public 2026-12-25 16:00 IST via vidIQ (Zapier refused: too many requests), https://www.youtube.com/shorts/2jxVPkGKb1A
 2026-12-25 | Mauro Prosperi, lost 9 days in the Sahara (1994) | Inside Out 2D | Lost In The Sahara For 9 Days #shorts | scheduled public 2026-12-25 20:00 IST via vidIQ (Zapier refused: too many requests), https://www.youtube.com/shorts/AtrvTxjnF7A
+| 2026-12-26 | Building fire, don't take the lift | Stick Story | Fire? Don't Take The Lift #shorts | ready, waiting for yes (10:00 IST) |
+| 2026-12-26 | Fainting first aid | Inside Out 2D | Someone Fainted? Don't Sit Them Up #shorts | ready, waiting for yes (16:00 IST) |
+| 2026-12-26 | Vesna Vulović, 10 km fall | Inside Out 2D | She Fell 10 km With No Parachute #shorts | ready, waiting for yes (20:00 IST) |
