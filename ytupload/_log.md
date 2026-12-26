@@ -35,3 +35,6 @@ date | topic | style | title | status
 2026-12-26 | Building fire, don't take the lift | Stick Story | Fire? Don't Take The Lift #shorts | scheduled public 2026-12-26 10:00 IST via vidIQ (Zapier refused: too many requests), https://www.youtube.com/shorts/iKJzTQmd5R8
 2026-12-26 | Fainting first aid | Inside Out 2D | Someone Fainted? Don't Sit Them Up #shorts | scheduled public 2026-12-26 16:00 IST via vidIQ (Zapier refused: too many requests), https://www.youtube.com/shorts/Mc1kEdcQxPg
 2026-12-26 | Vesna Vulović, 10 km fall | Inside Out 2D | She Fell 10 km With No Parachute #shorts | scheduled public 2026-12-26 20:00 IST via vidIQ (Zapier refused: too many requests), https://www.youtube.com/shorts/912sj0h3J8w
+2026-12-27 | earthquake: don't run outside, drop cover hold on | Stick Story | Earthquake? Don't Run Outside #shorts | ready, waiting for yes (10:00 IST)
+2026-12-27 | chest pain: don't drive yourself, call 112, rest, aspirin if not allergic | Inside Out 2D | Chest Pain? Don't Drive Yourself #shorts | ready, waiting for yes (16:00 IST)
+2026-12-27 | chemical in the eye: don't rub, rinse 20 min with cool water | Inside Out 2D | Chemical In Your Eye? Don't Rub It #shorts | ready, waiting for yes (20:00 IST)
