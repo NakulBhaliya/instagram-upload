@@ -38,3 +38,6 @@ date | topic | style | title | status
 2026-12-27 | earthquake: don't run outside, drop cover hold on | Stick Story | Earthquake? Don't Run Outside #shorts | scheduled public 2026-12-27 10:00 IST via vidIQ (Zapier refused: too many requests), https://www.youtube.com/shorts/B1YZ-FVSXhc
 2026-12-27 | chest pain: don't drive yourself, call 112, rest, aspirin if not allergic | Inside Out 2D | Chest Pain? Don't Drive Yourself #shorts | scheduled public 2026-12-27 16:00 IST via vidIQ (Zapier refused: too many requests), https://www.youtube.com/shorts/AYSTEntuZWU
 2026-12-27 | chemical in the eye: don't rub, rinse 20 min with cool water | Inside Out 2D | Chemical In Your Eye? Don't Rub It #shorts | scheduled public 2026-12-27 20:00 IST via vidIQ (Zapier refused: too many requests), https://www.youtube.com/shorts/ORsmzA82TUs
+2026-12-28 | stroke: don't wait, FAST, call 112 even if signs go | Inside Out 2D | Face Drooping? Don't Wait #shorts | ready, waiting for yes (10:00 IST)
+2026-12-28 | object stuck in a wound: don't pull it out, press around it | Stick Story | Stuck In A Wound? Don't Pull It Out #shorts | ready, waiting for yes (16:00 IST)
+2026-12-28 | swallowed button battery: don't wait, hospital now, no food/drink, don't make sick | Inside Out 2D | Kid Swallowed A Battery? Don't Wait #shorts | ready, waiting for yes (20:00 IST)
