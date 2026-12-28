@@ -41,3 +41,6 @@ date | topic | style | title | status
 2026-12-28 | stroke: don't wait, FAST, call 112 even if signs go | Inside Out 2D | Face Drooping? Don't Wait #shorts | scheduled public 2026-12-28 10:00 IST via vidIQ (Zapier refused: too many requests), https://www.youtube.com/shorts/nrJuvmFltF4
 2026-12-28 | object stuck in a wound: don't pull it out, press around it | Stick Story | Stuck In A Wound? Don't Pull It Out #shorts | scheduled public 2026-12-28 16:00 IST via vidIQ (Zapier refused: too many requests), https://www.youtube.com/shorts/-RtS4I3iw6c
 2026-12-28 | swallowed button battery: don't wait, hospital now, no food/drink, don't make sick | Inside Out 2D | Kid Swallowed A Battery? Don't Wait #shorts | scheduled public 2026-12-28 20:00 IST via vidIQ (Zapier refused: too many requests), https://www.youtube.com/shorts/Yj3atePpnCM
+2026-12-29 | seizure: nothing in the mouth, don't hold down, time it, 112 after 5 min | Inside Out 2D | Seizure? Nothing In Their Mouth #shorts | ready, waiting for yes (10:00 IST)
+2026-12-29 | bike crash: don't pull the helmet off, don't move them, warn traffic, 112 | Stick Story | Bike Crash? Don't Pull The Helmet Off #shorts | ready, waiting for yes (16:00 IST)
+2026-12-29 | broken leg: don't move it, pad it, no food/drink, 112 if bent | Inside Out 2D | Broken Leg? Don't Move It #shorts | ready, waiting for yes (20:00 IST)
