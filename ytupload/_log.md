@@ -44,3 +44,6 @@ date | topic | style | title | status
 2026-12-29 | seizure: nothing in the mouth, don't hold down, time it, 112 after 5 min | Inside Out 2D | Seizure? Nothing In Their Mouth #shorts | scheduled public 2026-12-29 10:00 IST via vidIQ (Zapier refused: too many requests), https://www.youtube.com/shorts/S8PF-UoKF00
 2026-12-29 | bike crash: don't pull the helmet off, don't move them, warn traffic, 112 | Stick Story | Bike Crash? Don't Pull The Helmet Off #shorts | scheduled public 2026-12-29 16:00 IST via vidIQ (Zapier refused: too many requests), https://www.youtube.com/shorts/I8VKwNY3oiQ
 2026-12-29 | broken leg: don't move it, pad it, no food/drink, 112 if bent | Inside Out 2D | Broken Leg? Don't Move It #shorts | scheduled public 2026-12-29 20:00 IST via vidIQ (Zapier refused: too many requests), https://www.youtube.com/shorts/IEBsOlBhfn4
+2026-12-30 | allergy throat swelling (anaphylaxis) | Inside Out | Throat Swelling? Don't Stand Up #shorts | ready, waiting for yes (10:00 IST)
+2026-12-30 | knocked-out tooth | Stick Story | Tooth Knocked Out? Don't Touch The Root #shorts | ready, waiting for yes (16:00 IST)
+2026-12-30 | diabetic passed out (low blood sugar) | Inside Out | Diabetic Passed Out? No Juice #shorts | ready, waiting for yes (20:00 IST)
