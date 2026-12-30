@@ -47,3 +47,6 @@ date | topic | style | title | status
 2026-12-30 | allergy throat swelling (anaphylaxis) | Inside Out | Throat Swelling? Don't Stand Up #shorts | scheduled public 2026-12-30 10:00 IST via Zapier, https://www.youtube.com/shorts/2IvKXWruyWM
 2026-12-30 | knocked-out tooth | Stick Story | Tooth Knocked Out? Don't Touch The Root #shorts | scheduled public 2026-12-30 16:00 IST via Zapier, https://www.youtube.com/shorts/wwHkhGBK4bg
 2026-12-30 | diabetic passed out (low blood sugar) | Inside Out | Diabetic Passed Out? No Juice #shorts | scheduled public 2026-12-30 20:00 IST via Zapier, https://www.youtube.com/shorts/bBazNCKDK7M
+2026-12-31 | freezing cold (hypothermia): no hot bath, no rubbing, no alcohol, blanket, 112 | Inside Out | Freezing Cold? No Hot Bath #shorts | ready, waiting for yes (10:00 IST)
+2026-12-31 | bee sting: no tweezers, scrape sideways, soap, cold cloth, 112 if swelling | Stick Story | Bee Sting? Don't Use Tweezers #shorts | ready, waiting for yes (16:00 IST)
+2026-12-31 | drunk friend passed out (alcohol poisoning): no cold shower, no coffee, side, stay, 112 | Inside Out | Drunk Friend Passed Out? No Cold Shower #shorts | ready, waiting for yes (20:00 IST)
